@@ -114,6 +114,8 @@ VENUES: list[tuple[str, str, str, float, float, str]] = [
     ("トヨタアリーナ", "東京", "お台場", 35.6278, 139.7824, "hall"),
     ("toyota arena tokyo", "東京", "お台場", 35.6278, 139.7824, "hall"),
     ("東京国際フォーラム", "東京", "有楽町", 35.6769, 139.7636, "hall"),
+    ("ニッショーホール", "東京", "虎ノ門", 35.6673, 139.7495, "hall"),
+    ("虎ノ門ヒルズ", "東京", "虎ノ門", 35.6669, 139.7495, "hall"),
     ("nhkホール", "東京", "渋谷", 35.6657, 139.6961, "hall"),
     ("line cube shibuya", "東京", "渋谷", 35.6637, 139.6987, "hall"),
     ("渋谷公会堂", "東京", "渋谷", 35.6637, 139.6987, "hall"),
@@ -137,12 +139,17 @@ VENUES: list[tuple[str, str, str, float, float, str]] = [
     ("j:comホール八王子", "東京", "八王子", 35.6548, 139.3396, "hall"),
     ("府中の森芸術劇場", "東京", "府中", 35.6766, 139.4932, "hall"),
     ("めぐろパーシモンホール", "東京", "目黒", 35.6194, 139.6708, "hall"),
+    ("野方区民ホール", "東京", "中野", 35.7191, 139.6531, "hall"),
     ("神田明神ホール", "東京", "御茶ノ水", 35.7020, 139.7679, "livehouse"),
+    ("kanda square hall", "東京", "神田", 35.6912, 139.7647, "hall"),
+    ("mon takanawa", "東京", "高輪", 35.6355, 139.7407, "hall"),
     ("ex theater roppongi", "東京", "六本木", 35.6615, 139.7279, "livehouse"),
     ("exシアター六本木", "東京", "六本木", 35.6615, 139.7279, "livehouse"),
     ("豊洲pit", "東京", "豊洲", 35.6501, 139.7905, "livehouse"),
     ("品川ステラボール", "東京", "品川", 35.6285, 139.7366, "livehouse"),
     ("品川インターシティホール", "東京", "品川", 35.6263, 139.7408, "hall"),
+    ("blaze gotanda", "東京", "五反田", 35.6263, 139.7243, "livehouse"),
+    ("gotanda g", "東京", "五反田", 35.6254, 139.7224, "livehouse"),
     # Tokyo livehouses
     ("spotify o-east", "東京", "渋谷", 35.6591, 139.6959, "livehouse"),
     ("spotify o-west", "東京", "渋谷", 35.6592, 139.6955, "livehouse"),
@@ -164,6 +171,8 @@ VENUES: list[tuple[str, str, str, float, float, str]] = [
     ("渋谷milkyway", "東京", "渋谷", 35.6617, 139.6987, "livehouse"),
     ("渋谷asia", "東京", "渋谷", 35.6587, 139.6954, "livehouse"),
     ("club asia", "東京", "渋谷", 35.6587, 139.6954, "livehouse"),
+    ("渋谷deseo", "東京", "渋谷", 35.6582, 139.6958, "livehouse"),
+    ("渋谷dive", "東京", "渋谷", 35.6552, 139.7069, "livehouse"),
     ("恵比寿liquidroom", "東京", "恵比寿", 35.6485, 139.7109, "livehouse"),
     ("liquidroom", "東京", "恵比寿", 35.6485, 139.7109, "livehouse"),
     ("恵比寿リキッドルーム", "東京", "恵比寿", 35.6485, 139.7109, "livehouse"),
@@ -171,6 +180,7 @@ VENUES: list[tuple[str, str, str, float, float, str]] = [
     ("恵比寿ガーデンホール", "東京", "恵比寿", 35.6423, 139.7138, "hall"),
     ("恵比寿creato", "東京", "恵比寿", 35.6494, 139.7117, "livehouse"),
     ("代官山unit", "東京", "代官山", 35.6491, 139.7061, "livehouse"),
+    ("daikanyama unit", "東京", "代官山", 35.6491, 139.7061, "livehouse"),
     ("代官山space odd", "東京", "代官山", 35.6512, 139.7042, "livehouse"),
     ("代官山晴れたら空に豆まいて", "東京", "代官山", 35.6496, 139.7026, "livehouse"),
     ("新宿loft", "東京", "新宿", 35.6946, 139.7027, "livehouse"),
@@ -181,6 +191,7 @@ VENUES: list[tuple[str, str, str, float, float, str]] = [
     ("新宿marble", "東京", "新宿", 35.6956, 139.7029, "livehouse"),
     ("新宿acb", "東京", "新宿", 35.6956, 139.7035, "livehouse"),
     ("新宿wildside", "東京", "新宿", 35.6937, 139.7097, "livehouse"),
+    ("新宿biske", "東京", "新宿", 35.6946, 139.7030, "livehouse"),
     ("下北沢shelter", "東京", "下北沢", 35.6615, 139.6695, "livehouse"),
     ("下北沢シェルター", "東京", "下北沢", 35.6615, 139.6695, "livehouse"),
     ("下北沢シャングリラ", "東京", "下北沢", 35.6624, 139.6683, "livehouse"),
@@ -203,6 +214,7 @@ VENUES: list[tuple[str, str, str, float, float, str]] = [
     ("上野音横丁", "東京", "上野", 35.7133, 139.7785, "livehouse"),
     ("浅草花劇場", "東京", "浅草", 35.7153, 139.7945, "hall"),
     ("秋葉原club goodman", "東京", "秋葉原", 35.7001, 139.7760, "livehouse"),
+    ("秋葉原zest", "東京", "秋葉原", 35.7004, 139.7711, "livehouse"),
     ("青山rizm", "東京", "青山", 35.6728, 139.7242, "livehouse"),
     ("青山月見ル君想フ", "東京", "青山", 35.6657, 139.7160, "livehouse"),
     ("blue note tokyo", "東京", "青山", 35.6619, 139.7141, "livehouse"),
@@ -240,12 +252,13 @@ VENUES: list[tuple[str, str, str, float, float, str]] = [
     ("カルッツかわさき", "神奈川", "川崎", 35.5303, 139.7076, "hall"),
     ("ミューザ川崎", "神奈川", "川崎", 35.5326, 139.6948, "hall"),
     ("相模女子大学グリーンホール", "神奈川", "相模大野", 35.5349, 139.4368, "hall"),
-    # Saitama / Chiba / North Kanto
+    # Saitama / Chiba / North Kanto / Yamanashi
     ("さいたまスーパーアリーナ", "埼玉", "さいたま新都心", 35.8949, 139.6309, "hall"),
     ("ベルーナドーム", "埼玉", "所沢", 35.7685, 139.4205, "hall"),
     ("大宮ソニックシティ", "埼玉", "大宮", 35.9062, 139.6198, "hall"),
     ("heavens rock さいたま", "埼玉", "さいたま新都心", 35.8962, 139.6340, "livehouse"),
     ("heaven's rock さいたま", "埼玉", "さいたま新都心", 35.8962, 139.6340, "livehouse"),
+    ("heaven's rock saitama", "埼玉", "さいたま新都心", 35.8962, 139.6340, "livehouse"),
     ("西川口hearts", "埼玉", "川口", 35.8152, 139.7037, "livehouse"),
     ("浦和ナルシス", "埼玉", "浦和", 35.8594, 139.6540, "livehouse"),
     ("幕張メッセ", "千葉", "幕張", 35.6484, 140.0346, "hall"),
@@ -260,8 +273,11 @@ VENUES: list[tuple[str, str, str, float, float, str]] = [
     ("水戸市民会館", "茨城", "水戸", 36.3775, 140.4675, "hall"),
     ("宇都宮市文化会館", "栃木", "宇都宮", 36.5446, 139.8781, "hall"),
     ("heaven's rock 宇都宮", "栃木", "宇都宮", 36.5553, 139.8842, "livehouse"),
+    ("heaven's rock utsunomiya", "栃木", "宇都宮", 36.5553, 139.8842, "livehouse"),
     ("高崎芸術劇場", "群馬", "高崎", 36.3227, 139.0185, "hall"),
     ("高崎club fleez", "群馬", "高崎", 36.3257, 139.0079, "livehouse"),
+    ("ycc県民文化ホール", "山梨", "甲府", 35.6542, 138.5670, "hall"),
+    ("ｙｃｃ県民文化ホール", "山梨", "甲府", 35.6542, 138.5670, "hall"),
     # Hokkaido
     ("札幌ドーム", "北海道", "札幌", 43.0151, 141.4097, "hall"),
     ("大和ハウス プレミストドーム", "北海道", "札幌", 43.0151, 141.4097, "hall"),
@@ -295,7 +311,9 @@ VENUES: list[tuple[str, str, str, float, float, str]] = [
     ("仙台サンプラザ", "宮城", "仙台", 38.2607, 140.8920, "hall"),
     ("東京エレクトロンホール宮城", "宮城", "仙台", 38.2654, 140.8691, "hall"),
     ("仙台銀行ホール イズミティ21", "宮城", "仙台", 38.3237, 140.8806, "hall"),
+    ("誰も知らない劇場", "宮城", "仙台", 38.2610, 140.8768, "hall"),
     ("仙台gigs", "宮城", "仙台", 38.2484, 140.9462, "livehouse"),
+    ("sendai gigs", "宮城", "仙台", 38.2484, 140.9462, "livehouse"),
     ("仙台pit", "宮城", "仙台", 38.2279, 140.8879, "livehouse"),
     ("仙台rensa", "宮城", "仙台", 38.2633, 140.8712, "livehouse"),
     ("rensa", "宮城", "仙台", 38.2633, 140.8712, "livehouse"),
@@ -303,6 +321,7 @@ VENUES: list[tuple[str, str, str, float, float, str]] = [
     ("仙台macana", "宮城", "仙台", 38.2631, 140.8717, "livehouse"),
     ("仙台enn", "宮城", "仙台", 38.2631, 140.8758, "livehouse"),
     ("マルホンまきあーとテラス", "宮城", "石巻", 38.4540, 141.3005, "hall"),
+    ("シェルターなんようホール", "山形", "南陽", 38.0558, 140.1456, "hall"),
     ("リンクステーションホール青森", "青森", "青森", 40.8226, 140.7535, "hall"),
     ("青森quarter", "青森", "青森", 40.8220, 140.7429, "livehouse"),
     ("盛岡市民文化ホール", "岩手", "盛岡", 39.7016, 141.1328, "hall"),
@@ -349,10 +368,13 @@ VENUES: list[tuple[str, str, str, float, float, str]] = [
     ("センチュリーホール", "愛知", "名古屋", 35.1342, 136.8996, "hall"),
     ("niterra日本特殊陶業市民会館", "愛知", "金山", 35.1463, 136.9003, "hall"),
     ("日本特殊陶業市民会館", "愛知", "金山", 35.1463, 136.9003, "hall"),
+    ("電気文化会館", "愛知", "伏見", 35.1682, 136.8992, "hall"),
+    ("ウインクあいち", "愛知", "名古屋", 35.1715, 136.8861, "hall"),
     ("御園座", "愛知", "伏見", 35.1681, 136.8979, "hall"),
     ("comtec portbase", "愛知", "名古屋", 35.1105, 136.8832, "livehouse"),
     ("ダイアモンドホール", "愛知", "新栄", 35.1695, 136.9195, "livehouse"),
     ("diamond hall", "愛知", "新栄", 35.1695, 136.9195, "livehouse"),
+    ("spade box", "愛知", "新栄", 35.1695, 136.9195, "livehouse"),
     ("名古屋クラブクアトロ", "愛知", "栄", 35.1636, 136.9073, "livehouse"),
     ("名古屋club quattro", "愛知", "栄", 35.1636, 136.9073, "livehouse"),
     ("ボトムライン", "愛知", "今池", 35.1694, 136.9369, "livehouse"),
@@ -367,6 +389,7 @@ VENUES: list[tuple[str, str, str, float, float, str]] = [
     ("新栄シャングリラ", "愛知", "新栄", 35.1695, 136.9195, "livehouse"),
     ("今池huck finn", "愛知", "今池", 35.1684, 136.9365, "livehouse"),
     ("今池club upset", "愛知", "今池", 35.1692, 136.9368, "livehouse"),
+    ("club upset", "愛知", "今池", 35.1692, 136.9368, "livehouse"),
     ("名古屋reny", "愛知", "栄", 35.1646, 136.9075, "livehouse"),
     ("ライブハウス浜松窓枠", "静岡", "浜松", 34.7044, 137.7347, "livehouse"),
     ("浜松窓枠", "静岡", "浜松", 34.7044, 137.7347, "livehouse"),
@@ -375,6 +398,9 @@ VENUES: list[tuple[str, str, str, float, float, str]] = [
     ("エコパアリーナ", "静岡", "袋井", 34.7438, 137.9708, "hall"),
     ("静岡市民文化会館", "静岡", "静岡", 34.9825, 138.3849, "hall"),
     ("live roxy shizuoka", "静岡", "静岡", 34.9722, 138.3895, "livehouse"),
+    ("shizuoka sunash", "静岡", "静岡", 34.9710, 138.3887, "livehouse"),
+    ("静岡umber", "静岡", "静岡", 34.9896, 138.4167, "livehouse"),
+    ("sound shower ark", "静岡", "清水", 35.0110, 138.4930, "livehouse"),
     ("柳ヶ瀬ants", "岐阜", "岐阜", 35.4176, 136.7592, "livehouse"),
     ("club-g", "岐阜", "岐阜", 35.4175, 136.7589, "livehouse"),
     ("長良川国際会議場", "岐阜", "岐阜", 35.4394, 136.7745, "hall"),
@@ -383,7 +409,9 @@ VENUES: list[tuple[str, str, str, float, float, str]] = [
     # Kansai (Osaka / Kyoto / Hyogo / Shiga / Nara / Wakayama)
     ("京セラドーム大阪", "大阪", "大阪ドーム", 34.6693, 135.4761, "hall"),
     ("大阪城ホール", "大阪", "大阪城公園", 34.6901, 135.5300, "hall"),
+    ("cool japan park osaka", "大阪", "大阪城公園", 34.6859, 135.5320, "hall"),
     ("フェスティバルホール", "大阪", "中之島", 34.6937, 135.4966, "hall"),
+    ("リーガロイヤルホテル大阪", "大阪", "中之島", 34.6905, 135.4867, "hall"),
     ("グランキューブ大阪", "大阪", "中之島", 34.6914, 135.4877, "hall"),
     ("大阪国際会議場", "大阪", "中之島", 34.6914, 135.4877, "hall"),
     ("オリックス劇場", "大阪", "本町", 34.6776, 135.4956, "hall"),
@@ -401,6 +429,10 @@ VENUES: list[tuple[str, str, str, float, float, str]] = [
     ("心斎橋janus", "大阪", "心斎橋", 34.6721, 135.5025, "livehouse"),
     ("心斎橋pangea", "大阪", "心斎橋", 34.6725, 135.4979, "livehouse"),
     ("心斎橋bronze", "大阪", "心斎橋", 34.6713, 135.4987, "livehouse"),
+    ("osaka bronze", "大阪", "心斎橋", 34.6713, 135.4987, "livehouse"),
+    ("心斎橋ショベル", "大阪", "心斎橋", 34.6718, 135.4986, "livehouse"),
+    ("心斎橋 ショベル", "大阪", "心斎橋", 34.6718, 135.4986, "livehouse"),
+    ("心斎橋sunhall", "大阪", "心斎橋", 34.6717, 135.4981, "livehouse"),
     ("心斎橋varon", "大阪", "心斎橋", 34.6759, 135.5030, "livehouse"),
     ("live house anima", "大阪", "心斎橋", 34.6725, 135.4984, "livehouse"),
     ("大阪muse", "大阪", "心斎橋", 34.6746, 135.5022, "livehouse"),
@@ -433,6 +465,7 @@ VENUES: list[tuple[str, str, str, float, float, str]] = [
     ("ワールド記念ホール", "兵庫", "神戸ポートアイランド", 34.6660, 135.2116, "hall"),
     ("glion arena kobe", "兵庫", "神戸三宮", 34.6820, 135.1973, "hall"),
     ("ジーライオンアリーナ", "兵庫", "神戸三宮", 34.6820, 135.1973, "hall"),
+    ("兵庫県立芸術文化センター", "兵庫", "西宮", 34.7457, 135.3578, "hall"),
     ("神戸国際会館", "兵庫", "神戸三宮", 34.6922, 135.1956, "hall"),
     ("神戸varit", "兵庫", "神戸三宮", 34.6915, 135.1904, "livehouse"),
     ("太陽と虎", "兵庫", "神戸三宮", 34.6962, 135.1965, "livehouse"),
@@ -442,8 +475,10 @@ VENUES: list[tuple[str, str, str, float, float, str]] = [
     ("滋賀u☆stone", "滋賀", "大津", 34.9794, 135.9016, "livehouse"),
     ("びわ湖ホール", "滋賀", "大津", 35.0061, 135.8758, "hall"),
     ("なら100年会館", "奈良", "奈良", 34.6808, 135.8169, "hall"),
+    ("上牧町ペガサスホール", "奈良", "北葛城", 34.5668, 135.7166, "hall"),
     ("奈良never land", "奈良", "奈良", 34.6852, 135.8147, "livehouse"),
     ("和歌山城ホール", "和歌山", "和歌山", 34.2295, 135.1695, "hall"),
+    ("和歌山club gate", "和歌山", "和歌山", 34.2279, 135.1743, "livehouse"),
     ("和歌山shelter", "和歌山", "和歌山", 34.2331, 135.1714, "livehouse"),
     # Chugoku & Shikoku
     ("広島グリーンアリーナ", "広島", "広島", 34.3991, 132.4547, "hall"),
@@ -482,6 +517,11 @@ VENUES: list[tuple[str, str, str, float, float, str]] = [
     ("福岡サンパレス", "福岡", "福岡", 33.6001, 130.4041, "hall"),
     ("福岡市民ホール", "福岡", "福岡", 33.5956, 130.4005, "hall"),
     ("福岡国際センター", "福岡", "福岡", 33.6016, 130.4036, "hall"),
+    ("福岡国際会議場", "福岡", "福岡", 33.6041, 130.4046, "hall"),
+    ("ffgホール", "福岡", "天神", 33.5914, 130.3999, "hall"),
+    ("rooms", "福岡", "天神", 33.5887, 130.3941, "livehouse"),
+    ("鳥栖市民文化会館", "佐賀", "鳥栖", 33.3775, 130.5060, "hall"),
+    ("都城市総合文化ホール", "宮崎", "都城", 31.7307, 131.0696, "hall"),
     ("drum logos", "福岡", "天神", 33.5919, 130.3941, "livehouse"),
     ("drum be-1", "福岡", "天神", 33.5919, 130.3942, "livehouse"),
     ("drum son", "福岡", "天神", 33.5919, 130.3943, "livehouse"),
@@ -556,6 +596,45 @@ PLACES: list[tuple[str, str, str, float, float]] = [
     ("町田", "東京", "町田", 35.5422, 139.4455),
     ("府中", "東京", "府中", 35.6722, 139.4804),
     ("調布", "東京", "調布", 35.6518, 139.5446),
+    ("五反田", "東京", "五反田", 35.6264, 139.7234),
+    ("虎ノ門", "東京", "虎ノ門", 35.6673, 139.7495),
+    ("港区", "東京", "港区", 35.6581, 139.7516),
+    ("中央区", "東京", "中央区", 35.6706, 139.7720),
+    ("千代田区", "東京", "千代田区", 35.6940, 139.7536),
+    ("豊島区", "東京", "池袋", 35.7295, 139.7109),
+    ("世田谷区", "東京", "世田谷", 35.6466, 139.6532),
+    ("江東区", "東京", "江東区", 35.6729, 139.8174),
+    ("台東区", "東京", "上野", 35.7126, 139.7800),
+    ("墨田区", "東京", "錦糸町", 35.7107, 139.8015),
+    ("品川区", "東京", "品川", 35.6092, 139.7302),
+    ("目黒区", "東京", "中目黒", 35.6415, 139.6982),
+    ("大田区", "東京", "蒲田", 35.5613, 139.7160),
+    ("文京区", "東京", "文京区", 35.7081, 139.7522),
+    ("杉並区", "東京", "高円寺", 35.7053, 139.6497),
+    ("中野区", "東京", "中野", 35.7074, 139.6638),
+    ("足立区", "東京", "北千住", 35.7750, 139.8045),
+    ("江戸川区", "東京", "江戸川", 35.7066, 139.8683),
+    ("北区", "東京", "赤羽", 35.7528, 139.7335),
+    ("shibuya", "東京", "渋谷", 35.6580, 139.7016),
+    ("shinjuku", "東京", "新宿", 35.6909, 139.7003),
+    ("shimokitazawa", "東京", "下北沢", 35.6613, 139.6680),
+    ("ikebukuro", "東京", "池袋", 35.7295, 139.7109),
+    ("ebisu", "東京", "恵比寿", 35.6467, 139.7101),
+    ("daikanyama", "東京", "代官山", 35.6481, 139.7031),
+    ("roppongi", "東京", "六本木", 35.6628, 139.7314),
+    ("gotanda", "東京", "五反田", 35.6264, 139.7234),
+    ("ariake", "東京", "有明", 35.6370, 139.7930),
+    ("yokohama", "神奈川", "横浜", 35.4658, 139.6223),
+    ("kawasaki", "神奈川", "川崎", 35.5314, 139.6969),
+    ("shizuoka", "静岡", "静岡", 34.9717, 138.3891),
+    ("utsunomiya", "栃木", "宇都宮", 36.5590, 139.8984),
+    ("sendai", "宮城", "仙台", 38.2601, 140.8824),
+    ("nagoya", "愛知", "名古屋", 35.1709, 136.8815),
+    ("osaka", "大阪", "梅田", 34.7025, 135.4959),
+    ("kyoto", "京都", "京都", 35.0037, 135.7595),
+    ("kobe", "兵庫", "神戸三宮", 34.6933, 135.1955),
+    ("fukuoka", "福岡", "福岡", 33.5902, 130.4017),
+    ("sapporo", "北海道", "札幌", 43.0686, 141.3508),
     ("みなとみらい", "神奈川", "みなとみらい", 35.4565, 139.6326),
     ("新横浜", "神奈川", "新横浜", 35.5075, 139.6176),
     ("横浜", "神奈川", "横浜", 35.4658, 139.6223),
@@ -867,16 +946,17 @@ def resolve_location(
                 lat, lng = jitter_coords(vlat, vlng, seed, spread_deg=0.0006)
                 return area, lat, lng, vtype
 
-    # 4. Match known city/station/district on venue first
-    if venue and not generic:
+    # 4. Match known city/station/ward on venue + address hint (case-insensitive for English names)
+    addr_blob = f"{venue} {pref_hint or ''}".lower()
+    if not generic or (pref_hint and len(pref_hint) > 4):
         if pref:
             for kw, pshort, alabel, plat, plng in PLACES_SORTED:
-                if pshort == pref and kw in venue:
+                if pshort == pref and kw.lower() in addr_blob:
                     area = f"{pshort}・{alabel}" if alabel != pshort else pshort
                     lat, lng = jitter_coords(plat, plng, seed, spread_deg=0.0045)
                     return area, lat, lng, infer_venue_type(venue, title)
         for kw, pshort, alabel, plat, plng in PLACES_SORTED:
-            if kw in venue:
+            if kw.lower() in venue_low:
                 area = f"{pshort}・{alabel}" if alabel != pshort else pshort
                 lat, lng = jitter_coords(plat, plng, seed, spread_deg=0.0045)
                 return area, lat, lng, infer_venue_type(venue, title)
@@ -1748,9 +1828,9 @@ def fetch_candy(now: dt.datetime) -> list[dict[str, Any]]:
 def fetch_tiget(now: dt.datetime) -> list[dict[str, Any]]:
     results: list[dict[str, Any]] = []
     seen_urls: set[str] = set()
-    # categories=1 (music), 24 (classical), 22 (comedy/stage)
+    generic_pref_counts: dict[str, int] = {}
     queries = [
-        ("https://tiget.net/events?categories=1&sort=play_date&page=", 6, None),
+        ("https://tiget.net/events?categories=1&sort=play_date&page=", 5, None),
         ("https://tiget.net/events?categories=24&sort=play_date&page=", 2, "クラシック"),
         ("https://tiget.net/events?categories=22&sort=play_date&page=", 2, "お笑い・ステージ"),
     ]
@@ -1761,7 +1841,7 @@ def fetch_tiget(now: dt.datetime) -> list[dict[str, Any]]:
     )
     for base_url, pages, forced_cat in queries:
         for p in range(1, pages + 1):
-            body = fetch_text(base_url + str(p))
+            body = fetch_text(base_url + str(p), timeout=8)
             if not body:
                 break
             cards = list(card_re.finditer(body))
@@ -1816,9 +1896,16 @@ def fetch_tiget(now: dt.datetime) -> list[dict[str, Any]]:
                     status=status,
                     status_label=status_label,
                 )
-                if ev:
-                    results.append(ev)
-            time.sleep(0.2)
+                if not ev:
+                    continue
+                # Avoid piling dozens of prefecture-center-only pins on top of Tokyo/Osaka stations
+                if "・" not in ev["area"]:
+                    pk = ev["area"]
+                    if generic_pref_counts.get(pk, 0) >= 5:
+                        continue
+                    generic_pref_counts[pk] = generic_pref_counts.get(pk, 0) + 1
+                results.append(ev)
+            time.sleep(0.15)
     return results
 
 

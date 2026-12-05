@@ -4,7 +4,7 @@
   // ---------------------------------------------------------------------------
   // Settings
   // ---------------------------------------------------------------------------
-  const EVENTS_URL = './data/events.json?v=20261205-1';
+  const EVENTS_URL = './data/events.json?v=20261205-2';
   const DEFAULT_CENTER = { lat: 35.6812, lng: 139.7671, label: '東京駅' };
   const DEFAULT_RADIUS_KM = 10;
   const MAX_RADIUS_KM = 100;
