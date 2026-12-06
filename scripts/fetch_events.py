@@ -27,7 +27,7 @@ from pathlib import Path
 from typing import Any
 
 JST = dt.timezone(dt.timedelta(hours=9))
-USER_AGENT = "Mozilla/5.0 (compatible; LiveRadarBot/1.0; +https://pg-darksan.github.io/live/)"
+USER_AGENT = "Mozilla/5.0 (compatible; LiveRadarBot/1.0; +https://live.hisator-notebook.com/)"
 SSL_CTX = ssl.create_default_context()
 
 # ---------------------------------------------------------------------------

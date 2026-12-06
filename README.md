@@ -1,6 +1,6 @@
 # ライブレーダー (live)
 
-公開URL: https://pg-darksan.github.io/live/
+公開URL: https://live.hisator-notebook.com/
 
 現在地や指定した地点から **半径◯km以内** で開催されるライブ・コンサート・フェス・ライブハウス公演を、地図と一覧で探せる Web アプリです。登録不要・無料。GitHub Pages で公開しています。
 
